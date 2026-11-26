@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the paper and this repository."
+title: "Alignment Substitution Analyzer (AlignSubs)"
+authors:
+  - family-names: "Karagöl"
+    given-names: "Alper"
+    orcid: "https://orcid.org/0009-0001-7864-0732"
+  - family-names: "Karagöl"
+    given-names: "Taner"
+    orcid: "https://orcid.org/0009-0005-1011-7661"
+license: GPL-3.0
+repository-code: "https://github.com/karagol-taner/Alignment-Substitution-Analyzer"
+url: "https://www.tanerkaragol.com/alignment-substitution-analyzer"
+preferred-citation:
+  type: article
+  title: "An Evolutionary Statistics Toolkit for Simplified Sequence Analysis on Web with Client-Side Processing"
+  authors:
+    - family-names: "Karagöl"
+      given-names: "Alper"
+      orcid: "https://orcid.org/0009-0001-7864-0732"
+    - family-names: "Karagöl"
+      given-names: "Taner"
+      orcid: "https://orcid.org/0009-0005-1011-7661"
+  journal: "bioRxiv"
+  year: 2024
+  doi: "10.1101/2024.08.01.606148"
